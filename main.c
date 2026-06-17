@@ -25,11 +25,7 @@ int main(int argc, char* argv[])
 
     initializeQueue(&userQueue);
 
-    // Seed the random number generator
-
     srand((unsigned int)time(NULL));
-
-    // Define the number of users to enqueue
 
     int numUsers = atoi(argv[1]);
 
@@ -39,15 +35,15 @@ int main(int argc, char* argv[])
         return 1;
     }
 
-    // Enqueue 5 random users
+    // enqueue users
 
     if (enqueueRandomUsers(&userQueue, numUsers) != 0)
     {
-        printf("Failed to enqueue random users due to memory allocation failure.\n");
+        printf("Error: failed to enqueue users.\n");
         return 1;
     }
 
-    // Dequeue and print all users
+    // dequeue one at a time and print
 
     User removedUser;
 
@@ -55,6 +51,7 @@ int main(int argc, char* argv[])
     {
         printUser(removedUser);
     }
+
     return 0;
 }
 
