@@ -3,8 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\Kade\\source\\repos\\DataStructuresAssignment1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DF6DFA01-DC59-4D36-A712-FFB76753A4EA}|DataStructuresAssignment1.vcxproj|C:\\Users\\Kade\\source\\repos\\DataStructuresAssignment1\\DataStructuresAssignment1.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{DF6DFA01-DC59-4D36-A712-FFB76753A4EA}|DataStructuresAssignment1.vcxproj|solutionrelative:DataStructuresAssignment1.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{DF6DFA01-DC59-4D36-A712-FFB76753A4EA}|DataStructuresAssignment1.vcxproj|C:\\Users\\Kade\\source\\repos\\DataStructuresAssignment1\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DF6DFA01-DC59-4D36-A712-FFB76753A4EA}|DataStructuresAssignment1.vcxproj|solutionrelative:main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF6DFA01-DC59-4D36-A712-FFB76753A4EA}|DataStructuresAssignment1.vcxproj|C:\\Users\\Kade\\source\\repos\\DataStructuresAssignment1\\queue.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DF6DFA01-DC59-4D36-A712-FFB76753A4EA}|DataStructuresAssignment1.vcxproj|solutionrelative:queue.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF6DFA01-DC59-4D36-A712-FFB76753A4EA}|DataStructuresAssignment1.vcxproj|C:\\Users\\Kade\\source\\repos\\DataStructuresAssignment1\\queue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DF6DFA01-DC59-4D36-A712-FFB76753A4EA}|DataStructuresAssignment1.vcxproj|solutionrelative:queue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 9,
+          "SelectedChildIndex": 12,
           "Children": [
             {
               "$type": "Bookmark",
@@ -53,21 +61,47 @@
               "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "DataStructuresAssignment1.c",
-              "DocumentMoniker": "C:\\Users\\Kade\\source\\repos\\DataStructuresAssignment1\\DataStructuresAssignment1.c",
-              "RelativeDocumentMoniker": "DataStructuresAssignment1.c",
-              "ToolTip": "C:\\Users\\Kade\\source\\repos\\DataStructuresAssignment1\\DataStructuresAssignment1.c",
-              "RelativeToolTip": "DataStructuresAssignment1.c",
-              "ViewState": "AgIAACUAAAAAAAAAAAAAAEAAAAAgAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "queue.c",
+              "DocumentMoniker": "C:\\Users\\Kade\\source\\repos\\DataStructuresAssignment1\\queue.c",
+              "RelativeDocumentMoniker": "queue.c",
+              "ToolTip": "C:\\Users\\Kade\\source\\repos\\DataStructuresAssignment1\\queue.c",
+              "RelativeToolTip": "queue.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHMAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
-              "WhenOpened": "2026-06-11T01:03:38.429Z",
+              "WhenOpened": "2026-06-17T21:54:20.712Z",
               "EditorCaption": ""
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "queue.h",
+              "DocumentMoniker": "C:\\Users\\Kade\\source\\repos\\DataStructuresAssignment1\\queue.h",
+              "RelativeDocumentMoniker": "queue.h",
+              "ToolTip": "C:\\Users\\Kade\\source\\repos\\DataStructuresAssignment1\\queue.h",
+              "RelativeToolTip": "queue.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-06-17T21:44:37.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.c",
+              "DocumentMoniker": "C:\\Users\\Kade\\source\\repos\\DataStructuresAssignment1\\main.c",
+              "RelativeDocumentMoniker": "main.c",
+              "ToolTip": "C:\\Users\\Kade\\source\\repos\\DataStructuresAssignment1\\main.c",
+              "RelativeToolTip": "main.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-06-11T01:03:38.429Z",
+              "EditorCaption": ""
             }
           ]
         }
